@@ -1,0 +1,85 @@
+{
+  "badges": [
+    {
+      "category": "Daily Habit Badges",
+      "items": [
+        {
+          "id": "green_starter",
+          "name": "Green Starter",
+          "description": "You took your first eco-friendly action!",
+          "criteria": { "type": "action_count_total", "threshold": 1 }
+        },
+        {
+          "id": "consistency_sprout",
+          "name": "Consistency Sprout",
+          "description": "Log actions for 3 consecutive days.",
+          "criteria": { "type": "streak_days", "threshold": 3 }
+        },
+        {
+          "id": "eco_routine_builder",
+          "name": "EcoRoutine Builder",
+          "description": "Log actions for 7 consecutive days.",
+          "criteria": { "type": "streak_days", "threshold": 7 }
+        },
+        {
+          "id": "sustainability_streak",
+          "name": "Sustainability Streak",
+          "description": "Log actions for 30 consecutive days.",
+          "criteria": { "type": "streak_days", "threshold": 30 }
+        }
+      ]
+    },
+    {
+      "category": "Action-Specific Badges",
+      "items": [
+        {
+          "id": "tree_guardian",
+          "name": "Tree Guardian",
+          "description": "Perform 'Plant a Tree' action 5 times.",
+          "criteria": { "type": "action_type_count", "action": "plant_tree", "threshold": 5 }
+        },
+        {
+          "id": "recycling_hero",
+          "name": "Recycling Hero",
+          "description": "Perform 'Recycle' action 10 times.",
+          "criteria": { "type": "action_type_count", "action": "recycle", "threshold": 10 }
+        },
+        {
+          "id": "pedal_power",
+          "name": "Pedal Power",
+          "description": "Perform 'Bike' action 15 times.",
+          "criteria": { "type": "action_type_count", "action": "bike", "threshold": 15 }
+        },
+        {
+          "id": "energy_saver",
+          "name": "Energy Saver",
+          "description": "Perform 'Save Energy' action 20 times.",
+          "criteria": { "type": "action_type_count", "action": "save_energy", "threshold": 20 }
+        },
+        {
+          "id": "water_protector",
+          "name": "Water Protector",
+          "description": "Perform 'Conserve Water' action 10 times.",
+          "criteria": { "type": "action_type_count", "action": "conserve_water", "threshold": 10 }
+        }
+      ]
+    },
+    {
+      "category": "Special Achievements",
+      "items": [
+        {
+          "id": "action_explorer",
+          "name": "Action Explorer",
+          "description": "Perform all available action types at least once.",
+          "criteria": { "type": "unique_action_types", "threshold": "all" }
+        },
+        {
+          "id": "eco_marathoner",
+          "name": "Eco Marathoner",
+          "description": "Log 100 total actions.",
+          "criteria": { "type": "action_count_total", "threshold": 100 }
+        }
+      ]
+    }
+  ]
+}
